@@ -249,3 +249,8 @@ a {
     gap: 1.5rem;
   }
 }
+
+h2.alert {
+  font-style: italic;
+  font-size: larger;
+}

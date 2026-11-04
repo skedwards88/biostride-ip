@@ -253,4 +253,5 @@ a {
 h2.alert {
   font-style: italic;
   font-size: larger;
+  padding-bottom: 1.5rem;
 }

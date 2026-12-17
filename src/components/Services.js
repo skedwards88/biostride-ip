@@ -52,7 +52,6 @@ export default function Services() {
   return (
     <div className="content" id="services">
       <div className="blurb">
-        <h2 className="alert">I am not currently accepting new projects.</h2>
         <h2>Trailblazing paths through biotech landscapes</h2>
         <p>Providing technical work products to inform IP counsel decisions.</p>
         <p>

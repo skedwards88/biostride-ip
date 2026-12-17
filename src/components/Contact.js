@@ -4,7 +4,6 @@ export default function Contact() {
   return (
     <div className="content" id="contact">
       <div className="leftBar">
-        <h2 className="alert">I am not currently accepting new projects.</h2>
         <h2>Colin Thom</h2>
         <h3>Senior Patent Agent</h3>
         <a href="mailto:colin@biostrideIP.com">colin@biostrideIP.com</a>
